@@ -6,7 +6,7 @@ import 'package:google_mlkit_text_recognition/google_mlkit_text_recognition.dart
 import 'package:geolocator/geolocator.dart';
 import 'package:url_launcher/url_launcher.dart';
 
-const scriptUrl = 'PASTE_YOUR_APPS_SCRIPT_URL_HERE';
+const scriptUrl = 'https://script.google.com/macros/s/AKfycbyJbM0DXiHeKQsqLgOmfntBOo5v1yhfHnNKmuPiYWqowoQ2ci5pkQ-Kb2aY0oKYsIijSg/exec';
 
 void main() => runApp(const MaterialApp(title: 'Parcels', home: ListPage()));
 
